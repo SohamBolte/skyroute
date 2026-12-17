@@ -1,0 +1,60 @@
+01:29:35.658906 scaling uniform-1  shards=1 workers=16 thr=85/s p50=186.6 p95=187.4 p99=188.0 failed=0
+01:29:59.140511 scaling uniform-2  shards=2 workers=32 thr=170/s p50=183.8 p95=347.6 p99=362.0 failed=0
+01:30:22.652571 scaling uniform-4  shards=4 workers=64 thr=335/s p50=165.4 p95=430.9 p99=528.1 failed=0
+01:30:46.209169 scaling uniform-8  shards=8 workers=128 thr=665/s p50=140.1 p95=535.8 p99=619.6 failed=0
+01:31:09.703158 scaling hotspot-4  shards=4 workers=64 thr=83/s p50=741.5 p95=745.0 p99=746.0 failed=0
+01:31:09.703377 wrote aws-final/scaling.json
+01:32:10.233790 surge admission=false stepdowns=0 resumes=0 expired=5879 early_released=0 reaper_writes=362 arrivals=22344 booked=11211 wasted=14974 late_commits=12531 deadline_dropped=43842 rejected=0 timeouts=59066 retries=48584
+01:33:10.677302 surge admission=true stepdowns=0 resumes=0 expired=967 early_released=0 reaper_writes=277 arrivals=22593 booked=12870 wasted=0 late_commits=0 deadline_dropped=0 rejected=50209 timeouts=0 retries=40486
+01:33:10.752831 wrote aws-final/surge.json
+01:33:18.001702 contention naive trial=0 acked=367 double=149 oversold=167 wave1=224 wave2=143 finalSold=196 held=4 divergent=84 abandoned=111
+01:33:25.416752 contention naive trial=1 acked=358 double=135 oversold=158 wave1=196 wave2=162 finalSold=195 held=5 divergent=77 abandoned=114
+01:33:32.694981 contention naive trial=2 acked=379 double=150 oversold=179 wave1=210 wave2=169 finalSold=198 held=2 divergent=89 abandoned=115
+01:33:40.104622 contention naive trial=3 acked=400 double=152 oversold=200 wave1=209 wave2=191 finalSold=197 held=1 divergent=95 abandoned=118
+01:33:47.327004 contention naive trial=4 acked=366 double=144 oversold=166 wave1=223 wave2=143 finalSold=198 held=2 divergent=83 abandoned=104
+01:33:54.910039 contention safe trial=0 acked=200 double=0 oversold=0 wave1=156 wave2=44 finalSold=200 held=0 divergent=0 abandoned=44
+01:34:02.433754 contention safe trial=1 acked=200 double=0 oversold=0 wave1=164 wave2=36 finalSold=200 held=0 divergent=0 abandoned=36
+01:34:09.990168 contention safe trial=2 acked=200 double=0 oversold=0 wave1=161 wave2=39 finalSold=200 held=0 divergent=0 abandoned=39
+01:34:17.621649 contention safe trial=3 acked=200 double=0 oversold=0 wave1=160 wave2=40 finalSold=200 held=0 divergent=0 abandoned=40
+01:34:25.167003 contention safe trial=4 acked=200 double=0 oversold=0 wave1=160 wave2=40 finalSold=200 held=0 divergent=0 abandoned=40
+01:34:25.167226 wrote aws-final/contention.json
+01:34:56.111030 failover trial=0 detect=250ms promote=253ms gap=310ms acked=5019 lost=0 double=0 dup=0 gaveUp=0(s0=0) replays=0
+01:35:27.050971 failover trial=1 detect=250ms promote=253ms gap=283ms acked=5019 lost=0 double=0 dup=0 gaveUp=0(s0=0) replays=1
+01:35:57.979111 failover trial=2 detect=250ms promote=253ms gap=285ms acked=5019 lost=0 double=0 dup=0 gaveUp=0(s0=0) replays=1
+01:36:28.931235 failover trial=3 detect=250ms promote=253ms gap=286ms acked=5019 lost=0 double=0 dup=0 gaveUp=0(s0=0) replays=0
+01:36:59.868273 failover trial=4 detect=250ms promote=253ms gap=293ms acked=5019 lost=0 double=0 dup=0 gaveUp=0(s0=0) replays=1
+01:36:59.875780 wrote aws-final/failover.json
+01:37:25.837485 rejoin pause_resume trial=0 promote=353ms refused=0 stale=0/7891 catchup=778ms truncated=0 acked=4182 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2137
+01:37:51.776178 rejoin pause_resume trial=1 promote=353ms refused=0 stale=0/12147 catchup=782ms truncated=0 acked=4182 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2124
+01:38:17.750748 rejoin pause_resume trial=2 promote=392ms refused=0 stale=0/7576 catchup=781ms truncated=0 acked=4182 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2102
+01:38:43.706354 rejoin kill_restart trial=0 promote=253ms refused=0 stale=0/0 catchup=54ms truncated=0 acked=4182 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2126
+01:39:09.654704 rejoin kill_restart trial=1 promote=253ms refused=0 stale=0/0 catchup=54ms truncated=0 acked=4182 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2069
+01:39:35.602363 rejoin kill_restart trial=2 promote=253ms refused=0 stale=0/0 catchup=54ms truncated=0 acked=4182 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2085
+01:40:04.259933 rejoin two_down trial=0 promote=0ms refused=67 stale=0/0 catchup=-1ms truncated=0 acked=3467 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2112
+01:40:32.879826 rejoin two_down trial=1 promote=0ms refused=67 stale=0/0 catchup=-1ms truncated=0 acked=3488 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2128
+01:41:01.698977 rejoin two_down trial=2 promote=0ms refused=68 stale=0/0 catchup=-1ms truncated=0 acked=3432 lost=0 double=0 dup=0 divergent=0 s0AfterLoss=0 otherAfter=2080
+01:41:01.699254 wrote aws-final/rejoin.json
+01:41:12.294344 fairness fcfs trial=0 P0 n=146 sameDay=34% meanWait=5389ms p95=9649ms
+01:41:12.294393 fairness fcfs trial=0 P1 n=307 sameDay=39% meanWait=5090ms p95=9417ms
+01:41:12.294408 fairness fcfs trial=0 P2 n=447 sameDay=43% meanWait=4982ms p95=9845ms
+01:41:22.900422 fairness priority trial=0 P0 n=146 sameDay=100% meanWait=836ms p95=1561ms
+01:41:22.900467 fairness priority trial=0 P1 n=307 sameDay=70% meanWait=3368ms p95=4931ms
+01:41:22.900491 fairness priority trial=0 P2 n=447 sameDay=0% meanWait=7661ms p95=9968ms
+01:41:33.444067 fairness fcfs trial=1 P0 n=137 sameDay=34% meanWait=5346ms p95=9605ms
+01:41:33.444111 fairness fcfs trial=1 P1 n=329 sameDay=39% meanWait=5013ms p95=9582ms
+01:41:33.444124 fairness fcfs trial=1 P2 n=434 sameDay=43% meanWait=4998ms p95=9738ms
+01:41:44.032906 fairness priority trial=1 P0 n=137 sameDay=100% meanWait=784ms p95=1487ms
+01:41:44.032949 fairness priority trial=1 P1 n=329 sameDay=68% meanWait=3387ms p95=5053ms
+01:41:44.032979 fairness priority trial=1 P2 n=434 sameDay=0% meanWait=7726ms p95=9964ms
+01:41:54.680310 fairness fcfs trial=2 P0 n=144 sameDay=46% meanWait=4788ms p95=9623ms
+01:41:54.680370 fairness fcfs trial=2 P1 n=313 sameDay=42% meanWait=4925ms p95=9548ms
+01:41:54.680384 fairness fcfs trial=2 P2 n=443 sameDay=37% meanWait=5398ms p95=9912ms
+01:42:05.323527 fairness priority trial=2 P0 n=144 sameDay=100% meanWait=844ms p95=1587ms
+01:42:05.323564 fairness priority trial=2 P1 n=313 sameDay=69% meanWait=3427ms p95=5030ms
+01:42:05.323599 fairness priority trial=2 P2 n=443 sameDay=0% meanWait=7721ms p95=10009ms
+01:42:05.336920 wrote aws-final/fairness.json
+01:43:06.415933 worstcase admission=false trial=0 arrivals=13807 booked=6073 hotSurgeBooked=448 otherSurge=100% recovery hot=5s other=0s promote=353ms stale=0/1802 catchup=816ms lost=0 double=0 dup=0 divergent=0 expired=2964 wasted=3671 429=0 timeouts=28921 stepdowns=1 P0=52% P1=51% P2=52% (surge P0=35% P2=35%)
+01:44:07.499699 worstcase admission=false trial=1 arrivals=13807 booked=6193 hotSurgeBooked=436 otherSurge=100% recovery hot=3s other=0s promote=353ms stale=0/1997 catchup=813ms lost=0 double=0 dup=0 divergent=0 expired=2922 wasted=3666 429=0 timeouts=28362 stepdowns=1 P0=53% P1=53% P2=53% (surge P0=38% P2=36%)
+01:45:08.518435 worstcase admission=true trial=0 arrivals=13807 booked=6716 hotSurgeBooked=870 otherSurge=100% recovery hot=0s other=0s promote=366ms stale=0/2081 catchup=754ms lost=0 double=0 dup=0 divergent=0 expired=1111 wasted=0 429=26562 timeouts=4 stepdowns=1 P0=63% P1=63% P2=50% (surge P0=49% P2=32%)
+01:46:09.539795 worstcase admission=true trial=1 arrivals=13806 booked=6629 hotSurgeBooked=827 otherSurge=100% recovery hot=0s other=0s promote=353ms stale=0/2098 catchup=755ms lost=0 double=0 dup=0 divergent=0 expired=1203 wasted=0 429=26494 timeouts=4 stepdowns=1 P0=61% P1=62% P2=51% (surge P0=46% P2=33%)
+01:46:09.540499 wrote aws-final/worstcase.json

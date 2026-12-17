@@ -1,0 +1,1090 @@
+{
+  "backend": "openai:mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "incidents": 33,
+  "exact_conditions_pct": 30.303030303030305,
+  "affected_shards_pct": 54.54545454545455,
+  "actions_pct": 42.42424242424242,
+  "fallback_pct": 6.0606060606060606,
+  "model_answered_exact_pct": 25.806451612903224,
+  "model_answered_actions_pct": 38.70967741935484,
+  "latency_p50_ms": 12666.498,
+  "latency_p95_ms": 41078.993,
+  "latency_max_ms": 59630.079,
+  "mean_input_tokens": 2772.3030303030305,
+  "mean_output_tokens": 155.6060606060606,
+  "cost_per_incident_usd": 0,
+  "total_cost_usd": 0,
+  "per_condition": [
+    {
+      "condition": "overload",
+      "tp": 0,
+      "fp": 0,
+      "fn": 9,
+      "precision": -1,
+      "recall": 0
+    },
+    {
+      "condition": "hot_shard",
+      "tp": 1,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1,
+      "recall": 0.167
+    },
+    {
+      "condition": "leader_failover",
+      "tp": 15,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.833,
+      "recall": 1
+    },
+    {
+      "condition": "stale_leader_rejoin",
+      "tp": 3,
+      "fp": 9,
+      "fn": 3,
+      "precision": 0.25,
+      "recall": 0.5
+    },
+    {
+      "condition": "quorum_loss",
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1,
+      "recall": 0.333
+    }
+  ],
+  "graded": [
+    {
+      "id": "healthy-0",
+      "scenario": "healthy",
+      "truth": [],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot_shard conditions. The system is healthy, but the busiest shard (shard 2) has a share of requests above 20%.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 8752.783,
+        "input_tokens": 2346,
+        "output_tokens": 119,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "overload_no_waiting_room-0",
+      "scenario": "overload_no_waiting_room",
+      "truth": [
+        "overload"
+      ],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard leaders were replaced, no shards had stale leaders rejoin, no quorum loss was detected, and no overloaded shards were identified. The system is healthy.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 7131.317,
+        "input_tokens": 2467,
+        "output_tokens": 116,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "overload_with_waiting_room-0",
+      "scenario": "overload_with_waiting_room",
+      "truth": [
+        "overload"
+      ],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot shard conditions. All shards are experiencing similar levels of stress.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 6912.405,
+        "input_tokens": 2444,
+        "output_tokens": 104,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "hot_shard-0",
+      "scenario": "hot_shard",
+      "truth": [
+        "hot_shard"
+      ],
+      "truth_shards": [
+        2
+      ],
+      "report": {
+        "conditions": [
+          "hot_shard",
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          2
+        ],
+        "severity": "warning",
+        "summary": "Shard 2 is the busiest with 88% of requests, experiencing leader failovers and stale leader rejoin issues. Shard 2 also had a leader failover, and the old leader on shard 2 was rejoining with issues.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 7816.949,
+        "input_tokens": 2391,
+        "output_tokens": 143,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "leader_crash-0",
+      "scenario": "leader_crash",
+      "truth": [
+        "leader_failover"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader promotion and stale leader rejoin, affecting the system. Shard 3 is the busiest.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 7211.911,
+        "input_tokens": 2390,
+        "output_tokens": 117,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "stale_leader-0",
+      "scenario": "stale_leader",
+      "truth": [
+        "leader_failover",
+        "stale_leader_rejoin"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover"
+        ],
+        "affected_shards": [
+          1
+        ],
+        "severity": "warning",
+        "summary": "Shard 1 experienced a leader failover and is now stressed with high 429s and errors.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 14617.538,
+        "input_tokens": 2388,
+        "output_tokens": 283,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "quorum_loss-0",
+      "scenario": "quorum_loss",
+      "truth": [
+        "quorum_loss"
+      ],
+      "truth_shards": [
+        0
+      ],
+      "report": {
+        "conditions": [
+          "quorum_loss"
+        ],
+        "affected_shards": [
+          0
+        ],
+        "severity": "critical",
+        "summary": "Shard(s) [0] lost their leader and could not fence a majority, so they are refusing writes.",
+        "actions": [
+          "restore_replicas"
+        ],
+        "source": "rules",
+        "fallback_reason": "unusable answer: invalid character '}' after array element",
+        "latency_ms": 59630.079,
+        "input_tokens": 6312,
+        "output_tokens": 213,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "crash_during_overload-0",
+      "scenario": "crash_during_overload",
+      "truth": [
+        "leader_failover",
+        "overload"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader promotion event, causing overload and affecting other shards due to the waiting room being disabled.",
+        "actions": [
+          "enable_waiting_room"
+        ],
+        "source": "llm",
+        "latency_ms": 17273.61,
+        "input_tokens": 2492,
+        "output_tokens": 108,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "follower_frozen-0",
+      "scenario": "follower_frozen",
+      "truth": [],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot_shard conditions. All shards are experiencing similar levels of stress.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 12078.735,
+        "input_tokens": 2332,
+        "output_tokens": 105,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "two_leaders_crash-0",
+      "scenario": "two_leaders_crash",
+      "truth": [
+        "leader_failover"
+      ],
+      "truth_shards": [
+        0,
+        2
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          0,
+          2
+        ],
+        "severity": "warning",
+        "summary": "Shard 0 and 2 experienced leader failovers and stale leader rejoin issues, affecting them. Other shards are not stressed.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 11660.166,
+        "input_tokens": 2444,
+        "output_tokens": 128,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "hub_meltdown-0",
+      "scenario": "hub_meltdown",
+      "truth": [
+        "hot_shard",
+        "leader_failover",
+        "stale_leader_rejoin"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover"
+        ],
+        "affected_shards": [
+          1
+        ],
+        "severity": "warning",
+        "summary": "Shard 1 experienced a leader promotion, resulting in a leader failover. Other shards are functioning normally.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 10913.677,
+        "input_tokens": 2459,
+        "output_tokens": 105,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "healthy-1",
+      "scenario": "healthy",
+      "truth": [],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot_shard conditions. All shards are experiencing similar levels of stress.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 9842.369,
+        "input_tokens": 2342,
+        "output_tokens": 105,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "overload_no_waiting_room-1",
+      "scenario": "overload_no_waiting_room",
+      "truth": [
+        "overload"
+      ],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          2
+        ],
+        "severity": "info",
+        "summary": "Shard 2 is experiencing high timeouts and errors, but no leader failover or stale leader rejoin issues. No overload or hot shard conditions are present.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 10432.075,
+        "input_tokens": 2446,
+        "output_tokens": 106,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "overload_with_waiting_room-1",
+      "scenario": "overload_with_waiting_room",
+      "truth": [
+        "overload"
+      ],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown overload or hot_shard conditions. The shard with the highest share_of_requests (shard 2) is experiencing leader failovers and stale leader rejoin issues, but this does not indicate a critical problem. The system is healthy.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 11402.727,
+        "input_tokens": 2460,
+        "output_tokens": 131,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "hot_shard-1",
+      "scenario": "hot_shard",
+      "truth": [
+        "hot_shard"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard had a leader failover or stale leader rejoin. No shard was overloaded or had a hot shard. The system is healthy.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 11150.496,
+        "input_tokens": 2413,
+        "output_tokens": 111,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "leader_crash-1",
+      "scenario": "leader_crash",
+      "truth": [
+        "leader_failover"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader promotion and stale leader rejoin, affecting the system. Shard 3 is experiencing issues with stale leaders.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 11583.814,
+        "input_tokens": 2394,
+        "output_tokens": 120,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "stale_leader-1",
+      "scenario": "stale_leader",
+      "truth": [
+        "leader_failover",
+        "stale_leader_rejoin"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader failover and stale leader rejoin, causing high 429s and stale appends rejected.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 21862.573,
+        "input_tokens": 2409,
+        "output_tokens": 317,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "quorum_loss-1",
+      "scenario": "quorum_loss",
+      "truth": [
+        "quorum_loss"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          1
+        ],
+        "severity": "warning",
+        "summary": "Shard 1 experienced leader failovers and stale leader rejoin events, with high errors and 429s.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 41078.993,
+        "input_tokens": 6304,
+        "output_tokens": 231,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "crash_during_overload-1",
+      "scenario": "crash_during_overload",
+      "truth": [
+        "leader_failover",
+        "overload"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader failover and stale leader rejoin. Shard 3 is stressed with high timeouts and errors.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 20970.602,
+        "input_tokens": 2515,
+        "output_tokens": 259,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "follower_frozen-1",
+      "scenario": "follower_frozen",
+      "truth": [],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "Shard 1, 2, and 3 are experiencing high load, but no leader failovers or stale leader rejoin issues. No overloaded shards are detected.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 12666.498,
+        "input_tokens": 2337,
+        "output_tokens": 114,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "two_leaders_crash-1",
+      "scenario": "two_leaders_crash",
+      "truth": [
+        "leader_failover"
+      ],
+      "truth_shards": [
+        0,
+        2
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          2
+        ],
+        "severity": "warning",
+        "summary": "Shard 2 experienced a leader failover and stale leader rejoin, affecting the shard. Other shards are functioning normally.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 12781.56,
+        "input_tokens": 2448,
+        "output_tokens": 104,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "hub_meltdown-1",
+      "scenario": "hub_meltdown",
+      "truth": [
+        "hot_shard",
+        "leader_failover",
+        "stale_leader_rejoin"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover"
+        ],
+        "affected_shards": [
+          1
+        ],
+        "severity": "warning",
+        "summary": "Shard 1 experienced a leader promotion, causing overload and affecting other shards due to the waiting room.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 12788.645,
+        "input_tokens": 2456,
+        "output_tokens": 106,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "healthy-2",
+      "scenario": "healthy",
+      "truth": [],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot_shard conditions. All shards are experiencing similar levels of stress.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 11789.122,
+        "input_tokens": 2343,
+        "output_tokens": 105,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "overload_no_waiting_room-2",
+      "scenario": "overload_no_waiting_room",
+      "truth": [
+        "overload"
+      ],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard leaders were replaced, no shards had stale leaders rejoin, no quorum loss was detected, and no overloaded shards were identified. The system is healthy.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 12889.121,
+        "input_tokens": 2467,
+        "output_tokens": 116,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "overload_with_waiting_room-2",
+      "scenario": "overload_with_waiting_room",
+      "truth": [
+        "overload"
+      ],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot shard. All shards are experiencing similar levels of stress.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 12289.002,
+        "input_tokens": 2468,
+        "output_tokens": 103,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "hot_shard-2",
+      "scenario": "hot_shard",
+      "truth": [
+        "hot_shard"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or leader problems. The system is healthy.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 11802.311,
+        "input_tokens": 2376,
+        "output_tokens": 99,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": false,
+      "actions_ok": false
+    },
+    {
+      "id": "leader_crash-2",
+      "scenario": "leader_crash",
+      "truth": [
+        "leader_failover"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader promotion event, causing a temporary increase in errors and timeouts.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 26192.285,
+        "input_tokens": 2400,
+        "output_tokens": 404,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "stale_leader-2",
+      "scenario": "stale_leader",
+      "truth": [
+        "leader_failover",
+        "stale_leader_rejoin"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          1
+        ],
+        "severity": "warning",
+        "summary": "A shard leader was replaced by a fenced follower; the old leader came back, was fenced and rejoined as a follower.",
+        "actions": [
+          "inspect_old_leader_host",
+          "replace_failed_replica"
+        ],
+        "source": "rules",
+        "fallback_reason": "unusable answer: invalid character '}' after array element",
+        "latency_ms": 16425.958,
+        "input_tokens": 2407,
+        "output_tokens": 200,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "quorum_loss-2",
+      "scenario": "quorum_loss",
+      "truth": [
+        "quorum_loss"
+      ],
+      "truth_shards": [
+        1
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          1
+        ],
+        "severity": "warning",
+        "summary": "Shard 1 experienced leader failovers and stale leader rejoin events, with high errors and 429s.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 39492.344,
+        "input_tokens": 6308,
+        "output_tokens": 231,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "crash_during_overload-2",
+      "scenario": "crash_during_overload",
+      "truth": [
+        "leader_failover",
+        "overload"
+      ],
+      "truth_shards": [
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover"
+        ],
+        "affected_shards": [
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 3 experienced a leader failover and is currently stressed with high errors and timeouts.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 22197.161,
+        "input_tokens": 2518,
+        "output_tokens": 280,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    },
+    {
+      "id": "follower_frozen-2",
+      "scenario": "follower_frozen",
+      "truth": [],
+      "truth_shards": [],
+      "report": {
+        "conditions": [],
+        "affected_shards": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "severity": "info",
+        "summary": "No shard has shown signs of overload or hot shard conditions. All shards are experiencing similar performance issues, but none have shown leader failovers or stale leader rejoin issues. The system is healthy.",
+        "actions": [
+          "none"
+        ],
+        "source": "llm",
+        "latency_ms": 13131.816,
+        "input_tokens": 2320,
+        "output_tokens": 122,
+        "cost_usd": 0
+      },
+      "exact_conditions": true,
+      "shards_ok": false,
+      "actions_ok": true
+    },
+    {
+      "id": "two_leaders_crash-2",
+      "scenario": "two_leaders_crash",
+      "truth": [
+        "leader_failover"
+      ],
+      "truth_shards": [
+        1,
+        3
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          1,
+          3
+        ],
+        "severity": "warning",
+        "summary": "Shard 1 and 3 experienced leader failovers and stale leader rejoin issues, affecting performance and stability.",
+        "actions": [
+          "inspect_old_leader_host",
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 13030.95,
+        "input_tokens": 2441,
+        "output_tokens": 117,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": true
+    },
+    {
+      "id": "hub_meltdown-2",
+      "scenario": "hub_meltdown",
+      "truth": [
+        "hot_shard",
+        "leader_failover",
+        "stale_leader_rejoin"
+      ],
+      "truth_shards": [
+        2
+      ],
+      "report": {
+        "conditions": [
+          "leader_failover",
+          "stale_leader_rejoin"
+        ],
+        "affected_shards": [
+          2
+        ],
+        "severity": "warning",
+        "summary": "Shard 2 experienced a leader promotion and had stale appends rejected. Other shards are not stressed.",
+        "actions": [
+          "replace_failed_replica"
+        ],
+        "source": "llm",
+        "latency_ms": 13243.501,
+        "input_tokens": 2449,
+        "output_tokens": 113,
+        "cost_usd": 0
+      },
+      "exact_conditions": false,
+      "shards_ok": true,
+      "actions_ok": false
+    }
+  ]
+}

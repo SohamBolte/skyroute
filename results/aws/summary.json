@@ -1,0 +1,544 @@
+{
+  "scaling": [
+    {
+      "label": "uniform-1",
+      "shards": 1,
+      "workers": 16,
+      "bookings": 1744,
+      "bookings_per_sec": 87.2,
+      "p50_ms": 182.201,
+      "p95_ms": 183.493,
+      "p99_ms": 184.206,
+      "failed": 0,
+      "shard_write_p50_hint": 0
+    },
+    {
+      "label": "uniform-2",
+      "shards": 2,
+      "workers": 32,
+      "bookings": 3382,
+      "bookings_per_sec": 169.1,
+      "p50_ms": 187.976,
+      "p95_ms": 348.719,
+      "p99_ms": 362.087,
+      "failed": 0,
+      "shard_write_p50_hint": 0
+    },
+    {
+      "label": "uniform-4",
+      "shards": 4,
+      "workers": 64,
+      "bookings": 6638,
+      "bookings_per_sec": 331.9,
+      "p50_ms": 156.671,
+      "p95_ms": 482.122,
+      "p99_ms": 566.966,
+      "failed": 0,
+      "shard_write_p50_hint": 0
+    },
+    {
+      "label": "uniform-8",
+      "shards": 8,
+      "workers": 128,
+      "bookings": 13226,
+      "bookings_per_sec": 661.3,
+      "p50_ms": 141.564,
+      "p95_ms": 525.519,
+      "p99_ms": 691.399,
+      "failed": 0,
+      "shard_write_p50_hint": 0
+    },
+    {
+      "label": "hotspot-4",
+      "shards": 4,
+      "workers": 64,
+      "bookings": 1669,
+      "bookings_per_sec": 83.45,
+      "p50_ms": 729.108,
+      "p95_ms": 736.82,
+      "p99_ms": 738.519,
+      "failed": 0,
+      "shard_write_p50_hint": 0
+    }
+  ],
+  "surge": [
+    {
+      "admission": false,
+      "capacity_bps": 331.9,
+      "arrivals": 22159,
+      "booked": 11199,
+      "spike_arrivals": 14697,
+      "spike_booked": 3833,
+      "post_arrivals": 5805,
+      "post_booked": 5709,
+      "base_p99_ms": 37.987,
+      "spike_p99_ms_booked": 17886.031,
+      "peak_goodput": 679,
+      "recovery_s_after_spike": 18,
+      "first_healthy_s_after_spike": 18,
+      "relapse_at_s": null,
+      "holds_expired": 5854,
+      "expiry_storm_start_s": 45,
+      "spike_end_s": 25,
+      "wasted_work": 14866,
+      "rejected_429": 0,
+      "client_requests": 83439,
+      "client_timeouts": 58036,
+      "gave_up": 10960
+    },
+    {
+      "admission": true,
+      "capacity_bps": 331.9,
+      "arrivals": 22401,
+      "booked": 12820,
+      "spike_arrivals": 14936,
+      "spike_booked": 5366,
+      "post_arrivals": 5808,
+      "post_booked": 5797,
+      "base_p99_ms": 36.138,
+      "spike_p99_ms_booked": 2651.127,
+      "peak_goodput": 357,
+      "recovery_s_after_spike": 4,
+      "first_healthy_s_after_spike": 4,
+      "relapse_at_s": null,
+      "holds_expired": 818,
+      "expiry_storm_start_s": null,
+      "spike_end_s": 25,
+      "wasted_work": 0,
+      "rejected_429": 48935,
+      "client_requests": 75393,
+      "client_timeouts": 0,
+      "gave_up": 9581
+    }
+  ],
+  "contention": {
+    "naive": {
+      "trial": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "capacity": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "passengers": [
+        1800,
+        1800,
+        1800,
+        1800,
+        1800
+      ],
+      "abandoned_holds": [
+        107,
+        121,
+        110,
+        130,
+        124
+      ],
+      "acked_bookings": [
+        388,
+        358,
+        399,
+        382,
+        341
+      ],
+      "double_sold_seats": [
+        139,
+        139,
+        158,
+        157,
+        129
+      ],
+      "oversold": [
+        188,
+        158,
+        199,
+        182,
+        141
+      ],
+      "sold_after_wave1": [
+        182,
+        221,
+        270,
+        239,
+        187
+      ],
+      "resold_in_wave2": [
+        206,
+        137,
+        129,
+        143,
+        154
+      ],
+      "final_sold_leader": [
+        197,
+        197,
+        199,
+        199,
+        198
+      ],
+      "final_held_leader": [
+        3,
+        3,
+        1,
+        1,
+        2
+      ],
+      "replica_divergent_seats": [
+        89,
+        79,
+        100,
+        90,
+        84
+      ]
+    },
+    "safe": {
+      "trial": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "capacity": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "passengers": [
+        1800,
+        1800,
+        1800,
+        1800,
+        1800
+      ],
+      "abandoned_holds": [
+        53,
+        45,
+        34,
+        43,
+        39
+      ],
+      "acked_bookings": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "double_sold_seats": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "oversold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sold_after_wave1": [
+        147,
+        155,
+        166,
+        157,
+        161
+      ],
+      "resold_in_wave2": [
+        53,
+        45,
+        34,
+        43,
+        39
+      ],
+      "final_sold_leader": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "final_held_leader": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replica_divergent_seats": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "failover": [
+    {
+      "trial": 0,
+      "kill_at_s": 10.00040237,
+      "detected_after_ms": 250.474,
+      "promoted_after_ms": 252.72,
+      "client_gap_ms": 281.76005999999984,
+      "acked_bookings": 4976,
+      "lost_bookings": 0,
+      "double_sold_seats": 0,
+      "duplicate_bookings": 0,
+      "gave_up": 0,
+      "gave_up_shard0": 0,
+      "idempotent_replays": 0
+    },
+    {
+      "trial": 1,
+      "kill_at_s": 10.000055512,
+      "detected_after_ms": 273.273,
+      "promoted_after_ms": 275.548,
+      "client_gap_ms": 332.01154799999875,
+      "acked_bookings": 4976,
+      "lost_bookings": 0,
+      "double_sold_seats": 0,
+      "duplicate_bookings": 0,
+      "gave_up": 0,
+      "gave_up_shard0": 0,
+      "idempotent_replays": 0
+    },
+    {
+      "trial": 2,
+      "kill_at_s": 10.000976006,
+      "detected_after_ms": 250.763,
+      "promoted_after_ms": 253.079,
+      "client_gap_ms": 290.6437359999998,
+      "acked_bookings": 4976,
+      "lost_bookings": 0,
+      "double_sold_seats": 0,
+      "duplicate_bookings": 0,
+      "gave_up": 0,
+      "gave_up_shard0": 0,
+      "idempotent_replays": 0
+    },
+    {
+      "trial": 3,
+      "kill_at_s": 10.000296076,
+      "detected_after_ms": 251.206,
+      "promoted_after_ms": 253.743,
+      "client_gap_ms": 279.6812769999999,
+      "acked_bookings": 4976,
+      "lost_bookings": 0,
+      "double_sold_seats": 0,
+      "duplicate_bookings": 0,
+      "gave_up": 0,
+      "gave_up_shard0": 0,
+      "idempotent_replays": 1
+    },
+    {
+      "trial": 4,
+      "kill_at_s": 10.000675881,
+      "detected_after_ms": 250.271,
+      "promoted_after_ms": 252.408,
+      "client_gap_ms": 285.8788679999993,
+      "acked_bookings": 4976,
+      "lost_bookings": 0,
+      "double_sold_seats": 0,
+      "duplicate_bookings": 0,
+      "gave_up": 0,
+      "gave_up_shard0": 0,
+      "idempotent_replays": 0
+    }
+  ],
+  "fairness": {
+    "fcfs_P0": {
+      "same": [
+        37.65720650157206,
+        33.56164383561644,
+        45.833333333333336
+      ],
+      "wait": [
+        5.24538042487117,
+        4.815811798611111,
+        5.470807198630137
+      ],
+      "p95": [
+        9.729462666666667,
+        9.685341000000001,
+        9.756952
+      ],
+      "n": [
+        142.33333333333334,
+        137,
+        146
+      ]
+    },
+    "fcfs_P1": {
+      "same": [
+        39.943740217461254,
+        39.08794788273616,
+        41.533546325878596
+      ],
+      "wait": [
+        5.078300853063296,
+        4.953524782747604,
+        5.170107293159609
+      ],
+      "p95": [
+        9.617745666666666,
+        9.518599,
+        9.739637
+      ],
+      "n": [
+        316.3333333333333,
+        307,
+        329
+      ]
+    },
+    "fcfs_P2": {
+      "same": [
+        40.792116875127626,
+        37.020316027088036,
+        42.72930648769575
+      ],
+      "wait": [
+        5.1940875067984456,
+        5.059285677852349,
+        5.4302792595936795
+      ],
+      "p95": [
+        9.939729333333332,
+        9.895369,
+        9.967618
+      ],
+      "n": [
+        441.3333333333333,
+        434,
+        447
+      ]
+    },
+    "priority_P0": {
+      "same": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "wait": [
+        0.8264916796579601,
+        0.7968406569343066,
+        0.8466509931506849
+      ],
+      "p95": [
+        1.55549,
+        1.510341,
+        1.582818
+      ],
+      "n": [
+        142.33333333333334,
+        137,
+        146
+      ]
+    },
+    "priority_P1": {
+      "same": [
+        68.8325266902046,
+        67.78115501519757,
+        69.70684039087948
+      ],
+      "wait": [
+        3.462532011958048,
+        3.4517868273615635,
+        3.4721229209726445
+      ],
+      "p95": [
+        5.098652666666666,
+        5.039511999999999,
+        5.161807
+      ],
+      "n": [
+        316.3333333333333,
+        307,
+        329
+      ]
+    },
+    "priority_P2": {
+      "same": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wait": [
+        7.829954547769185,
+        7.7985016845637585,
+        7.8636946359447
+      ],
+      "p95": [
+        10.115393333333333,
+        10.109966,
+        10.123939
+      ],
+      "n": [
+        441.3333333333333,
+        434,
+        447
+      ]
+    }
+  },
+  "fairness_meta": [
+    {
+      "policy": "fcfs",
+      "trial": 0,
+      "same_day_seats": 360,
+      "notify_lag_max": 4,
+      "notify_done_ms": 2058,
+      "rebook_done_ms": 10291
+    },
+    {
+      "policy": "priority",
+      "trial": 0,
+      "same_day_seats": 360,
+      "notify_lag_max": 4,
+      "notify_done_ms": 2040,
+      "rebook_done_ms": 10351
+    },
+    {
+      "policy": "fcfs",
+      "trial": 1,
+      "same_day_seats": 360,
+      "notify_lag_max": 4,
+      "notify_done_ms": 2050,
+      "rebook_done_ms": 10299
+    },
+    {
+      "policy": "priority",
+      "trial": 1,
+      "same_day_seats": 360,
+      "notify_lag_max": 4,
+      "notify_done_ms": 2046,
+      "rebook_done_ms": 10334
+    },
+    {
+      "policy": "fcfs",
+      "trial": 2,
+      "same_day_seats": 360,
+      "notify_lag_max": 4,
+      "notify_done_ms": 2048,
+      "rebook_done_ms": 10295
+    },
+    {
+      "policy": "priority",
+      "trial": 2,
+      "same_day_seats": 360,
+      "notify_lag_max": 4,
+      "notify_done_ms": 2046,
+      "rebook_done_ms": 10357
+    }
+  ]
+}

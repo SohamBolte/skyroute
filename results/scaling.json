@@ -1,0 +1,62 @@
+[
+  {
+    "label": "uniform-1",
+    "shards": 1,
+    "workers": 16,
+    "bookings": 1555,
+    "bookings_per_sec": 77.75,
+    "p50_ms": 202.268,
+    "p95_ms": 217.071,
+    "p99_ms": 229.878,
+    "failed": 0,
+    "shard_write_p50_hint": 0
+  },
+  {
+    "label": "uniform-2",
+    "shards": 2,
+    "workers": 32,
+    "bookings": 3211,
+    "bookings_per_sec": 160.55,
+    "p50_ms": 193.989,
+    "p95_ms": 354.09,
+    "p99_ms": 383.743,
+    "failed": 0,
+    "shard_write_p50_hint": 0
+  },
+  {
+    "label": "uniform-4",
+    "shards": 4,
+    "workers": 64,
+    "bookings": 6531,
+    "bookings_per_sec": 326.55,
+    "p50_ms": 136.816,
+    "p95_ms": 582.646,
+    "p99_ms": 685.703,
+    "failed": 0,
+    "shard_write_p50_hint": 0
+  },
+  {
+    "label": "uniform-8",
+    "shards": 8,
+    "workers": 128,
+    "bookings": 13569,
+    "bookings_per_sec": 678.45,
+    "p50_ms": 148.587,
+    "p95_ms": 434.502,
+    "p99_ms": 692.843,
+    "failed": 0,
+    "shard_write_p50_hint": 0
+  },
+  {
+    "label": "hotspot-4",
+    "shards": 4,
+    "workers": 64,
+    "bookings": 1561,
+    "bookings_per_sec": 78.05,
+    "p50_ms": 777.295,
+    "p95_ms": 800.965,
+    "p99_ms": 806.841,
+    "failed": 0,
+    "shard_write_p50_hint": 0
+  }
+]

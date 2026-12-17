@@ -1,0 +1,92 @@
+[
+  {
+    "mode": "off",
+    "trial": 0,
+    "offered_bps": 195.93,
+    "booked": 5870,
+    "arrivals": 5870,
+    "p50_ms": 18.718,
+    "p99_ms": 62.066,
+    "copilot_http_gets": 0
+  },
+  {
+    "mode": "1hz",
+    "trial": 0,
+    "offered_bps": 195.93,
+    "booked": 5870,
+    "arrivals": 5870,
+    "p50_ms": 18.169,
+    "p99_ms": 56.208,
+    "copilot_http_gets": 465
+  },
+  {
+    "mode": "10hz",
+    "trial": 0,
+    "offered_bps": 195.93,
+    "booked": 5868,
+    "arrivals": 5868,
+    "p50_ms": 18.26,
+    "p99_ms": 58.962,
+    "copilot_http_gets": 4515
+  },
+  {
+    "mode": "off",
+    "trial": 1,
+    "offered_bps": 195.93,
+    "booked": 5870,
+    "arrivals": 5870,
+    "p50_ms": 18.766,
+    "p99_ms": 59.276,
+    "copilot_http_gets": 0
+  },
+  {
+    "mode": "1hz",
+    "trial": 1,
+    "offered_bps": 195.93,
+    "booked": 5873,
+    "arrivals": 5873,
+    "p50_ms": 18.426,
+    "p99_ms": 59.267,
+    "copilot_http_gets": 465
+  },
+  {
+    "mode": "10hz",
+    "trial": 1,
+    "offered_bps": 195.93,
+    "booked": 5872,
+    "arrivals": 5872,
+    "p50_ms": 17.861,
+    "p99_ms": 58.784,
+    "copilot_http_gets": 4515
+  },
+  {
+    "mode": "off",
+    "trial": 2,
+    "offered_bps": 195.93,
+    "booked": 5873,
+    "arrivals": 5873,
+    "p50_ms": 18.254,
+    "p99_ms": 57.622,
+    "copilot_http_gets": 0
+  },
+  {
+    "mode": "1hz",
+    "trial": 2,
+    "offered_bps": 195.93,
+    "booked": 5872,
+    "arrivals": 5872,
+    "p50_ms": 18.173,
+    "p99_ms": 58.682,
+    "copilot_http_gets": 465
+  },
+  {
+    "mode": "10hz",
+    "trial": 2,
+    "offered_bps": 195.93,
+    "booked": 5872,
+    "arrivals": 5872,
+    "p50_ms": 18.007,
+    "p99_ms": 58.248,
+    "copilot_http_gets": 4515
+  }
+]

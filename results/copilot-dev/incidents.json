@@ -1,0 +1,4337 @@
+[
+  {
+    "id": "healthy-0",
+    "scenario": "healthy",
+    "trial": 0,
+    "admission": false,
+    "conditions": [],
+    "affected_shards": [],
+    "expected_actions": [
+      "none"
+    ],
+    "notes": "load 0.45x, surge 0.00x, hot=false, fault=\"\" on shard 0, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 134.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 5,
+          "ok_per_s": 135,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 10,
+          "ok_per_s": 135,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 15,
+          "ok_per_s": 134.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 20,
+          "ok_per_s": 135,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 25,
+          "ok_per_s": 107.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 50
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.26,
+          "committed_ops_per_s": [
+            36.8,
+            30.2,
+            32.8,
+            37.4,
+            35.4,
+            27
+          ],
+          "ok_per_s": [
+            73.8,
+            60.2,
+            65.6,
+            74.8,
+            70.8,
+            54
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.26,
+          "committed_ops_per_s": [
+            30.4,
+            41.6,
+            35.6,
+            34,
+            36.2,
+            27.6
+          ],
+          "ok_per_s": [
+            60.8,
+            83.2,
+            71.2,
+            68.2,
+            72.4,
+            55
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            34.8,
+            31,
+            34.4,
+            32,
+            30.2,
+            25
+          ],
+          "ok_per_s": [
+            69.8,
+            61.8,
+            69,
+            64.2,
+            60,
+            50
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            32.4,
+            32.2,
+            32.2,
+            31.4,
+            33.2,
+            27.8
+          ],
+          "ok_per_s": [
+            65,
+            64.6,
+            64.4,
+            62.6,
+            66.4,
+            55.6
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": null
+    }
+  },
+  {
+    "id": "overload_no_waiting_room-0",
+    "scenario": "overload_no_waiting_room",
+    "trial": 0,
+    "admission": false,
+    "conditions": [
+      "overload"
+    ],
+    "affected_shards": [],
+    "expected_actions": [
+      "enable_waiting_room"
+    ],
+    "notes": "load 0.30x, surge 1.80x, hot=false, fault=\"\" on shard 2, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 90,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 5,
+          "ok_per_s": 245.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 10,
+          "ok_per_s": 360.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 128.2,
+          "wasted_work_per_s": 183.4,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 15,
+          "ok_per_s": 196.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 542.4,
+          "wasted_work_per_s": 212.8,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 20,
+          "ok_per_s": 443.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 788.8,
+          "wasted_work_per_s": 428.6,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 25,
+          "ok_per_s": 630.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 111.4,
+          "wasted_work_per_s": 78.8,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            21.6,
+            61.4,
+            88.8,
+            33.2,
+            82,
+            117
+          ],
+          "ok_per_s": [
+            43.2,
+            143.6,
+            211.6,
+            147,
+            250.2,
+            210.2
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            27.6,
+            118.8,
+            179.2,
+            20.6
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            21.4,
+            62.6,
+            90.4,
+            35,
+            78.6,
+            122.2
+          ],
+          "ok_per_s": [
+            42.6,
+            147.2,
+            213.2,
+            142.8,
+            256.4,
+            225.6
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            22.8,
+            123.2,
+            180,
+            28.4
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            21.8,
+            60.2,
+            83.6,
+            35,
+            78.8,
+            122.2
+          ],
+          "ok_per_s": [
+            43.8,
+            142.6,
+            219.8,
+            138.6,
+            260.4,
+            222.4
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            36.8,
+            143.8,
+            200,
+            23.6
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.27,
+          "committed_ops_per_s": [
+            25.2,
+            61,
+            85.2,
+            29.8,
+            78.4,
+            127.6
+          ],
+          "ok_per_s": [
+            50.4,
+            143.6,
+            221.2,
+            145.8,
+            257.6,
+            241.4
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            41,
+            156.6,
+            229.6,
+            38.8
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": null
+    }
+  },
+  {
+    "id": "overload_with_waiting_room-0",
+    "scenario": "overload_with_waiting_room",
+    "trial": 0,
+    "admission": true,
+    "conditions": [
+      "overload"
+    ],
+    "affected_shards": [],
+    "expected_actions": [
+      "add_capacity"
+    ],
+    "notes": "load 0.30x, surge 1.80x, hot=false, fault=\"\" on shard 1, waiting room=true",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": true,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 90,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 5,
+          "ok_per_s": 232,
+          "shed_429_per_s": 227,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 10,
+          "ok_per_s": 342.2,
+          "shed_429_per_s": 1064.2,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 15,
+          "ok_per_s": 338.4,
+          "shed_429_per_s": 1070,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 20,
+          "ok_per_s": 287.8,
+          "shed_429_per_s": 498,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 25,
+          "ok_per_s": 72,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.27,
+          "committed_ops_per_s": [
+            25.6,
+            56.8,
+            85.2,
+            84.4,
+            72.8,
+            20.2
+          ],
+          "ok_per_s": [
+            51.2,
+            114.6,
+            170.8,
+            169.4,
+            144.8,
+            40.4
+          ],
+          "shed_429_per_s": [
+            0,
+            70.4,
+            317.6,
+            288,
+            115.8,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            99,
+            100,
+            100,
+            99,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            23.6,
+            58.8,
+            85.6,
+            84.8,
+            70.6,
+            16.8
+          ],
+          "ok_per_s": [
+            47.4,
+            118.6,
+            171.2,
+            169.4,
+            140.6,
+            33.6
+          ],
+          "shed_429_per_s": [
+            0,
+            51.8,
+            233.4,
+            244.8,
+            124.2,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            100,
+            100,
+            100,
+            99,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            20.6,
+            59.6,
+            85.8,
+            84,
+            69.4,
+            17.2
+          ],
+          "ok_per_s": [
+            41,
+            119.8,
+            171.4,
+            168.4,
+            138.6,
+            34.4
+          ],
+          "shed_429_per_s": [
+            0,
+            52.4,
+            282.6,
+            287,
+            113.6,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            98,
+            100,
+            100,
+            100,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            20.2,
+            56.8,
+            85.8,
+            85,
+            75,
+            17.8
+          ],
+          "ok_per_s": [
+            40.4,
+            115.6,
+            171.4,
+            170,
+            149.6,
+            35.6
+          ],
+          "shed_429_per_s": [
+            0,
+            52.4,
+            230.6,
+            250.2,
+            144.4,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            99,
+            100,
+            100,
+            100,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": null
+    }
+  },
+  {
+    "id": "hot_shard-0",
+    "scenario": "hot_shard",
+    "trial": 0,
+    "admission": false,
+    "conditions": [
+      "hot_shard"
+    ],
+    "affected_shards": [
+      1
+    ],
+    "expected_actions": [
+      "split_hot_flight"
+    ],
+    "notes": "load 0.60x, surge 0.00x, hot=true, fault=\"\" on shard 1, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 137.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 108.2,
+          "wasted_work_per_s": 95,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 5,
+          "ok_per_s": 154.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 248.8,
+          "wasted_work_per_s": 137.2,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 10,
+          "ok_per_s": 154.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 332.8,
+          "wasted_work_per_s": 148,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 15,
+          "ok_per_s": 159.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 382.2,
+          "wasted_work_per_s": 155.2,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 20,
+          "ok_per_s": 134.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 270.6,
+          "wasted_work_per_s": 125.4,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 25,
+          "ok_per_s": 147.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 30,
+          "wasted_work_per_s": 19.6,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.04,
+          "committed_ops_per_s": [
+            17.2,
+            16.4,
+            15.6,
+            18.4,
+            0,
+            0
+          ],
+          "ok_per_s": [
+            34.4,
+            32.8,
+            31.2,
+            36.8,
+            0,
+            0
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.87,
+          "committed_ops_per_s": [
+            57.8,
+            64.4,
+            64.8,
+            64,
+            86.2,
+            102
+          ],
+          "ok_per_s": [
+            234,
+            260.4,
+            277.4,
+            273.2,
+            291.8,
+            188.2
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            108.2,
+            248.8,
+            332.8,
+            382.2,
+            270.6,
+            30
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1.6
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.04,
+          "committed_ops_per_s": [
+            19.2,
+            18.6,
+            16.8,
+            19.6,
+            0,
+            0
+          ],
+          "ok_per_s": [
+            38.2,
+            37.2,
+            33.6,
+            39.2,
+            0,
+            0
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.04,
+          "committed_ops_per_s": [
+            17.6,
+            19,
+            18.8,
+            19,
+            0,
+            0
+          ],
+          "ok_per_s": [
+            35.4,
+            37.8,
+            37.6,
+            38,
+            0,
+            0
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": null
+    }
+  },
+  {
+    "id": "leader_crash-0",
+    "scenario": "leader_crash",
+    "trial": 0,
+    "admission": false,
+    "conditions": [
+      "leader_failover"
+    ],
+    "affected_shards": [
+      3
+    ],
+    "expected_actions": [
+      "replace_failed_replica"
+    ],
+    "notes": "load 0.50x, surge 0.00x, hot=false, fault=\"kill\" on shard 3, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 178.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 5,
+          "ok_per_s": 150,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 4,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 10,
+          "ok_per_s": 119.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 15,
+          "ok_per_s": 150.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 20,
+          "ok_per_s": 150,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 50
+        },
+        {
+          "t": 25,
+          "ok_per_s": 149.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 50
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            49.2,
+            39.4,
+            29.8,
+            37,
+            37.8,
+            33.8
+          ],
+          "ok_per_s": [
+            98.8,
+            78.4,
+            60,
+            73.8,
+            75.4,
+            67.6
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            40.8,
+            36.8,
+            32.6,
+            38,
+            39.6,
+            41.6
+          ],
+          "ok_per_s": [
+            81.6,
+            73.6,
+            65.2,
+            76.2,
+            79.2,
+            83
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            45.8,
+            39,
+            25,
+            42.6,
+            33.8,
+            35.8
+          ],
+          "ok_per_s": [
+            91.8,
+            78,
+            50,
+            85,
+            67.8,
+            71.4
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 2,
+          "epoch": 2,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            43,
+            28.8,
+            32.4,
+            32.6,
+            38.8,
+            38.2
+          ],
+          "ok_per_s": [
+            86,
+            69.6,
+            64.8,
+            65.2,
+            77.6,
+            76.4
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": [
+        {
+          "t": 9.3,
+          "shard": 3,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 9.3,
+          "shard": 3,
+          "kind": "leader_promoted",
+          "info": "epoch=2 last_index=704 last_epoch=1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "stale_leader-0",
+    "scenario": "stale_leader",
+    "trial": 0,
+    "admission": false,
+    "conditions": [
+      "leader_failover",
+      "stale_leader_rejoin"
+    ],
+    "affected_shards": [
+      3
+    ],
+    "expected_actions": [
+      "inspect_old_leader_host",
+      "replace_failed_replica"
+    ],
+    "notes": "load 0.50x, surge 0.00x, hot=false, fault=\"pause\" on shard 3, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 150,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 5,
+          "ok_per_s": 146.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 10,
+          "ok_per_s": 152.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 3.2,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 5000
+        },
+        {
+          "t": 15,
+          "ok_per_s": 150.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 20,
+          "ok_per_s": 149.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 50
+        },
+        {
+          "t": 25,
+          "ok_per_s": 120.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            41,
+            38,
+            37.2,
+            39.4,
+            37.2,
+            28.8
+          ],
+          "ok_per_s": [
+            81.8,
+            76,
+            74.6,
+            78.6,
+            74.2,
+            57.8
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            36.6,
+            38.2,
+            39.8,
+            30.8,
+            34.8,
+            28.8
+          ],
+          "ok_per_s": [
+            73.4,
+            76,
+            80.2,
+            61.4,
+            69.4,
+            57.6
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            38.2,
+            35.4,
+            34.4,
+            40,
+            37.4,
+            27.6
+          ],
+          "ok_per_s": [
+            76.4,
+            70.8,
+            68.8,
+            80.2,
+            74.8,
+            55
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 2,
+          "epoch": 2,
+          "no_leader_now": false,
+          "share_of_requests": 0.26,
+          "committed_ops_per_s": [
+            34.2,
+            28.4,
+            47.6,
+            40.2,
+            40.4,
+            35
+          ],
+          "ok_per_s": [
+            68.4,
+            70.4,
+            82.2,
+            80.2,
+            80.8,
+            70
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            3.2,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 1,
+          "stale_appends_rejected": 2,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": [
+        {
+          "t": 9.4,
+          "shard": 3,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 9.4,
+          "shard": 3,
+          "kind": "leader_promoted",
+          "info": "epoch=2 last_index=722 last_epoch=1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "quorum_loss-0",
+    "scenario": "quorum_loss",
+    "trial": 0,
+    "admission": false,
+    "conditions": [
+      "quorum_loss"
+    ],
+    "affected_shards": [
+      0
+    ],
+    "expected_actions": [
+      "restore_replicas"
+    ],
+    "notes": "load 0.50x, surge 0.00x, hot=false, fault=\"two_down\" on shard 0, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 150,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 5,
+          "ok_per_s": 133.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 56.4,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 10,
+          "ok_per_s": 110.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 154.8,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 15,
+          "ok_per_s": 108,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 167.2,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 20,
+          "ok_per_s": 110.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 162.8,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        },
+        {
+          "t": 25,
+          "ok_per_s": 67.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 96.4,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 25
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 74,
+          "no_leader_now": true,
+          "share_of_requests": 0.38,
+          "committed_ops_per_s": [
+            35.4,
+            13.2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ok_per_s": [
+            71,
+            42.6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            56.4,
+            154.8,
+            167.2,
+            162.8,
+            96.4
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.21,
+          "committed_ops_per_s": [
+            40.6,
+            36.8,
+            35.6,
+            38.6,
+            37.4,
+            21.6
+          ],
+          "ok_per_s": [
+            81,
+            73.6,
+            71.4,
+            76.8,
+            75,
+            43.2
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.2,
+          "committed_ops_per_s": [
+            35.2,
+            37,
+            34.4,
+            34.6,
+            37.4,
+            25.4
+          ],
+          "ok_per_s": [
+            70.2,
+            74,
+            69,
+            69,
+            75,
+            50.6
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.21,
+          "committed_ops_per_s": [
+            38.8,
+            38.2,
+            40.6,
+            35,
+            35.2,
+            20.6
+          ],
+          "ok_per_s": [
+            78,
+            76.2,
+            81.2,
+            69.8,
+            70.4,
+            41.2
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": [
+        {
+          "t": 8.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 8.3,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 2"
+        },
+        {
+          "t": 8.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 8.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 3"
+        },
+        {
+          "t": 8.8,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 8.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 4"
+        },
+        {
+          "t": 9.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 9.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 5"
+        },
+        {
+          "t": 9.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 9.5,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 6"
+        },
+        {
+          "t": 9.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 9.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 7"
+        },
+        {
+          "t": 10,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 10.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 8"
+        },
+        {
+          "t": 10.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 10.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 9"
+        },
+        {
+          "t": 10.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 10.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 10"
+        },
+        {
+          "t": 10.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 10.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 11"
+        },
+        {
+          "t": 11.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 11.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 12"
+        },
+        {
+          "t": 11.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 11.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 13"
+        },
+        {
+          "t": 11.8,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 11.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 14"
+        },
+        {
+          "t": 12.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 12.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 15"
+        },
+        {
+          "t": 12.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 12.5,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 16"
+        },
+        {
+          "t": 12.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 12.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 17"
+        },
+        {
+          "t": 13,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 13.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 18"
+        },
+        {
+          "t": 13.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 13.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 19"
+        },
+        {
+          "t": 13.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 13.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 20"
+        },
+        {
+          "t": 14,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 14,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 21"
+        },
+        {
+          "t": 14.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 14.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 22"
+        },
+        {
+          "t": 14.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 14.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 23"
+        },
+        {
+          "t": 14.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 14.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 24"
+        },
+        {
+          "t": 15.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 15.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 25"
+        },
+        {
+          "t": 15.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 15.5,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 26"
+        },
+        {
+          "t": 15.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 15.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 27"
+        },
+        {
+          "t": 16,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 16.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 28"
+        },
+        {
+          "t": 16.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 16.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 29"
+        },
+        {
+          "t": 16.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 16.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 30"
+        },
+        {
+          "t": 17,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 17,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 31"
+        },
+        {
+          "t": 17.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 17.3,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 32"
+        },
+        {
+          "t": 17.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 17.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 33"
+        },
+        {
+          "t": 17.8,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 17.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 34"
+        },
+        {
+          "t": 18.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 18.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 35"
+        },
+        {
+          "t": 18.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 18.5,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 36"
+        },
+        {
+          "t": 18.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 18.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 37"
+        },
+        {
+          "t": 19,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 19.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 38"
+        },
+        {
+          "t": 19.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 19.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 39"
+        },
+        {
+          "t": 19.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 19.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 40"
+        },
+        {
+          "t": 19.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 20,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 41"
+        },
+        {
+          "t": 20.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 20.3,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 42"
+        },
+        {
+          "t": 20.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 20.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 43"
+        },
+        {
+          "t": 20.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 20.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 44"
+        },
+        {
+          "t": 21.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 21.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 45"
+        },
+        {
+          "t": 21.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 21.5,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 46"
+        },
+        {
+          "t": 21.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 21.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 47"
+        },
+        {
+          "t": 22.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 22.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 48"
+        },
+        {
+          "t": 22.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 22.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 49"
+        },
+        {
+          "t": 22.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 22.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 50"
+        },
+        {
+          "t": 22.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 23,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 51"
+        },
+        {
+          "t": 23.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 23.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 52"
+        },
+        {
+          "t": 23.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 23.5,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 53"
+        },
+        {
+          "t": 23.8,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 23.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 54"
+        },
+        {
+          "t": 24.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 24.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 55"
+        },
+        {
+          "t": 24.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 24.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 56"
+        },
+        {
+          "t": 24.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 24.8,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 57"
+        },
+        {
+          "t": 25.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 25.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 58"
+        },
+        {
+          "t": 25.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 25.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 59"
+        },
+        {
+          "t": 25.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 25.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 60"
+        },
+        {
+          "t": 25.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 26,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 61"
+        },
+        {
+          "t": 26.2,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 26.3,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 62"
+        },
+        {
+          "t": 26.5,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 26.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 63"
+        },
+        {
+          "t": 26.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 26.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 64"
+        },
+        {
+          "t": 27.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 27.2,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 65"
+        },
+        {
+          "t": 27.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 27.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 66"
+        },
+        {
+          "t": 27.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 27.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 67"
+        },
+        {
+          "t": 28.1,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 28.1,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 68"
+        },
+        {
+          "t": 28.4,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 28.4,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 69"
+        },
+        {
+          "t": 28.7,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 28.7,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 70"
+        },
+        {
+          "t": 29,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 29,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 71"
+        },
+        {
+          "t": 29.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 29.3,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 72"
+        },
+        {
+          "t": 29.6,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 29.6,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 73"
+        },
+        {
+          "t": 29.9,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 29.9,
+          "shard": 0,
+          "kind": "failover_failed",
+          "info": "no quorum: 1/3 replicas fenced at epoch 74"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crash_during_overload-0",
+    "scenario": "crash_during_overload",
+    "trial": 0,
+    "admission": false,
+    "conditions": [
+      "leader_failover",
+      "overload"
+    ],
+    "affected_shards": [
+      0
+    ],
+    "expected_actions": [
+      "enable_waiting_room",
+      "replace_failed_replica"
+    ],
+    "notes": "load 0.30x, surge 1.80x, hot=false, fault=\"kill\" on shard 0, waiting room=false",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": false,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 129,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 500
+        },
+        {
+          "t": 5,
+          "ok_per_s": 285.4,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 82.4,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 10,
+          "ok_per_s": 311.6,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 204.2,
+          "wasted_work_per_s": 245.6,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 15,
+          "ok_per_s": 372.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 735.4,
+          "wasted_work_per_s": 459.4,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 20,
+          "ok_per_s": 585.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 661.6,
+          "wasted_work_per_s": 387.6,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        },
+        {
+          "t": 25,
+          "ok_per_s": 518.2,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 54.2,
+          "wasted_work_per_s": 47.6,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 2500
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 1,
+          "epoch": 2,
+          "no_leader_now": false,
+          "share_of_requests": 0.28,
+          "committed_ops_per_s": [
+            32.6,
+            49.6,
+            64.2,
+            67.8,
+            98.2,
+            98.4
+          ],
+          "ok_per_s": [
+            72,
+            162.2,
+            214.2,
+            259.8,
+            297.8,
+            179.4
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            82.4,
+            88,
+            240,
+            178.4,
+            17
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.24,
+          "committed_ops_per_s": [
+            32.8,
+            73,
+            70.2,
+            64,
+            102.6,
+            86
+          ],
+          "ok_per_s": [
+            71,
+            172,
+            194.4,
+            252.2,
+            294.4,
+            144.8
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            44.8,
+            173.2,
+            158.8,
+            7.4
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.25,
+          "committed_ops_per_s": [
+            30.8,
+            73,
+            71.6,
+            63.4,
+            94.4,
+            102.2
+          ],
+          "ok_per_s": [
+            64.4,
+            171.8,
+            187,
+            245.8,
+            291.4,
+            191.8
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            39,
+            179,
+            178.2,
+            25.2
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.23,
+          "committed_ops_per_s": [
+            33.2,
+            74.8,
+            74.2,
+            66.4,
+            98.2,
+            85.8
+          ],
+          "ok_per_s": [
+            72.2,
+            172.2,
+            181.8,
+            249.2,
+            280,
+            154.8
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            32.4,
+            143.2,
+            146.2,
+            4.6
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": [
+        {
+          "t": 6.3,
+          "shard": 0,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 6.3,
+          "shard": 0,
+          "kind": "leader_promoted",
+          "info": "epoch=2 last_index=685 last_epoch=1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hub_meltdown-0",
+    "scenario": "hub_meltdown",
+    "trial": 0,
+    "admission": true,
+    "conditions": [
+      "hot_shard",
+      "leader_failover",
+      "stale_leader_rejoin"
+    ],
+    "affected_shards": [
+      1
+    ],
+    "expected_actions": [
+      "inspect_old_leader_host",
+      "replace_failed_replica",
+      "split_hot_flight"
+    ],
+    "notes": "load 0.30x, surge 1.60x, hot=true, fault=\"pause\" on shard 1, waiting room=true",
+    "digest": {
+      "window_s": 30,
+      "bucket_s": 5,
+      "shards": 4,
+      "waiting_room_enabled": true,
+      "global": [
+        {
+          "t": 0,
+          "ok_per_s": 106.8,
+          "shed_429_per_s": 0,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 50
+        },
+        {
+          "t": 5,
+          "ok_per_s": 149.2,
+          "shed_429_per_s": 611.4,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 10,
+          "ok_per_s": 149.8,
+          "shed_429_per_s": 1009.4,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0.6,
+          "wasted_work_per_s": 0.2,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 15,
+          "ok_per_s": 269.8,
+          "shed_429_per_s": 1413.8,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 20,
+          "ok_per_s": 150.2,
+          "shed_429_per_s": 593.2,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        },
+        {
+          "t": 25,
+          "ok_per_s": 81.4,
+          "shed_429_per_s": 6.6,
+          "unavailable_503_per_s": 0,
+          "timeout_504_per_s": 0,
+          "wasted_work_per_s": 0,
+          "deadline_dropped_per_s": 0,
+          "gateway_p99_ms": 1000
+        }
+      ],
+      "per_shard": [
+        {
+          "shard": 0,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.06,
+          "committed_ops_per_s": [
+            12,
+            26.2,
+            38.2,
+            62.4,
+            22.2,
+            6.4
+          ],
+          "ok_per_s": [
+            24,
+            52.4,
+            76.4,
+            125,
+            44.2,
+            12.8
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 1,
+          "leader_replica": 2,
+          "epoch": 2,
+          "no_leader_now": false,
+          "share_of_requests": 0.81,
+          "committed_ops_per_s": [
+            72.6,
+            39.6,
+            48.4,
+            95,
+            80.6,
+            63.6
+          ],
+          "ok_per_s": [
+            145.4,
+            115.8,
+            67.8,
+            202.6,
+            163.2,
+            126.8
+          ],
+          "shed_429_per_s": [
+            0,
+            611.4,
+            1009.4,
+            1413.8,
+            593.2,
+            6.6
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0.6,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            100,
+            100,
+            100,
+            100,
+            31
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 2,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 2,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.06,
+          "committed_ops_per_s": [
+            9.8,
+            34.4,
+            40.8,
+            58.2,
+            20.6,
+            5.8
+          ],
+          "ok_per_s": [
+            19.6,
+            69.2,
+            81.4,
+            116.2,
+            41.2,
+            11.6
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        },
+        {
+          "shard": 3,
+          "leader_replica": 0,
+          "epoch": 1,
+          "no_leader_now": false,
+          "share_of_requests": 0.06,
+          "committed_ops_per_s": [
+            12.4,
+            32.4,
+            39,
+            54.2,
+            26.8,
+            5.6
+          ],
+          "ok_per_s": [
+            24.8,
+            64.8,
+            78,
+            108.4,
+            53.6,
+            11.2
+          ],
+          "shed_429_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "errors_5xx_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "waiting_room_depth_max": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "commit_timeouts_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "holds_expired_per_s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replicas_unreachable": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "leader_stepdowns": 0,
+          "stale_appends_rejected": 0,
+          "divergent_entries_truncated": 0,
+          "old_leader_rejoins": 0
+        }
+      ],
+      "events": [
+        {
+          "t": 9.4,
+          "shard": 1,
+          "kind": "leader_suspected"
+        },
+        {
+          "t": 9.4,
+          "shard": 1,
+          "kind": "leader_promoted",
+          "info": "epoch=2 last_index=1307 last_epoch=1"
+        }
+      ]
+    }
+  }
+]

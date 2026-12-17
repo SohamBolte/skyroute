@@ -1,0 +1,19 @@
+# Scrapes the gateway and the 12 replicas of a 4-shard cluster started by
+# `skyreroute bench demo` (ports: gateway 7100, shard s replica r 7200+10s+r).
+global:
+  scrape_interval: 1s
+  evaluation_interval: 1s
+scrape_configs:
+  - job_name: gateway
+    static_configs:
+      - targets: ['host.docker.internal:7100']
+  - job_name: shard
+    static_configs:
+      - targets: ['host.docker.internal:7200', 'host.docker.internal:7201', 'host.docker.internal:7202']
+        labels: {shard: '0'}
+      - targets: ['host.docker.internal:7210', 'host.docker.internal:7211', 'host.docker.internal:7212']
+        labels: {shard: '1'}
+      - targets: ['host.docker.internal:7220', 'host.docker.internal:7221', 'host.docker.internal:7222']
+        labels: {shard: '2'}
+      - targets: ['host.docker.internal:7230', 'host.docker.internal:7231', 'host.docker.internal:7232']
+        labels: {shard: '3'}
